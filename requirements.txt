@@ -1,0 +1,4 @@
+aiohttp==3.9.5
+BeautifulSoup==3.2.2
+beautifulsoup4==4.13.5
+colorama==0.4.6
